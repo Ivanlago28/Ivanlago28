@@ -37,7 +37,7 @@ E-commerce website for a clothing brand, including full store setup and customis
 
 ### 🏋️ TrainingLife
 
-Web application for sports coaches to create, organise and share exercises and training sessions. *Currently in development.*
+Web application for sports coaches to create, organise and share exercises and training sessions. Developed primarily with Claude Code, leveraging AI agents and skills to support the software development workflow. *Currently in development.*
 
 `React` `Next.js` `Node.js` `Supabase` `Vercel` `Cloudflare` `Claude Code`
 
