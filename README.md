@@ -8,16 +8,16 @@ Computer Engineering graduate from the University of Málaga with nearly three y
 🌐 Spanish (native) · English (C1)  
 🔗 [LinkedIn](https://www.linkedin.com/in/ivan-lago-guerreira/)
 
-## Technologies
+## Technical Skills
 
-- **Backend & Integration:** Java, REST, SOAP, Oracle SOA Suite, OSB, WebLogic
-- **Databases:** SQL, PL/SQL, Oracle, PostgreSQL, Supabase
-- **Web Development:** JavaScript, React, Next.js, Node.js, PrestaShop
-- **Cloud & DevOps:** Azure, Vercel, Cloudflare, Git, SVN, Maven, Jenkins, Nexus, SonarQube
-- **AI & Research:** Python, PyTorch, nnU-Net v2, U-Mamba, CUDA
-- **AI-Assisted Development:** Claude Code, GitHub Copilot
-
-**Currently learning:** Spring Boot and microservices.
+| Area | Technologies |
+| --- | --- |
+| Backend & Integration | Java, REST, SOAP, Oracle SOA Suite, OSB, WebLogic |
+| Databases | SQL, PL/SQL, Oracle Database |
+| Development Tools & CI/CD | Git, SVN, Maven, Jenkins, Nexus, SonarQube, Azure |
+| Academic Research | Python, PyTorch, nnU-Net v2, U-Mamba, CUDA |
+| AI-Assisted Development | Claude Code, GitHub Copilot |
+| Currently Learning | Spring Boot, Microservices |
 
 ---
 
@@ -39,7 +39,7 @@ E-commerce website for a clothing brand, including full store setup and customis
 
 Web application for sports coaches to create, organise and share exercises and training sessions. Developed primarily with Claude Code, leveraging AI agents and skills to support the software development workflow. *Currently in development.*
 
-`React` `Next.js` `Node.js` `Supabase` `Vercel` `Cloudflare` `Claude Code`
+**Project stack (AI-assisted):** `React` `Next.js` `Node.js` `Supabase` `Vercel` `Cloudflare`
 
 ---
 
