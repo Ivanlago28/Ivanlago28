@@ -1,62 +1,50 @@
 # Hi, I'm Iván Lago 👋
 
-**Software Engineer | Java Backend & Enterprise Integration | Computer Engineering**
+**Software Engineer | Java Backend & Enterprise Integration**
 
-I'm a Computer Engineering graduate from the University of Málaga with nearly three years of software development experience, including international projects.
-
-My professional background focuses on Java backend development, enterprise application integration, SOAP-to-REST migrations and relational databases. I'm currently expanding my expertise in Spring Boot, microservices and full-stack development.
+Computer Engineering graduate from the University of Málaga with nearly three years of software development experience, including international projects. My background focuses on backend development, enterprise integration and databases.
 
 📍 Málaga, Spain · Open to international opportunities  
 🌐 Spanish (native) · English (C1)  
 🔗 [LinkedIn](https://www.linkedin.com/in/ivan-lago-guerreira/)
 
-## Technical Skills
+## Technologies
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Java, Python, SQL, PL/SQL, JavaScript |
-| Backend & Integration | Oracle SOA Suite, Oracle Service Bus (OSB), REST, SOAP, WebLogic |
-| Databases | Oracle Database, PostgreSQL, Supabase |
-| Web Development | React, Next.js, Node.js, PrestaShop |
-| DevOps & Cloud | Git, SVN, Maven, Jenkins, Nexus, SonarQube, Azure, Vercel, Cloudflare |
-| Artificial Intelligence | PyTorch, nnU-Net v2, U-Mamba, CUDA |
-| AI-Assisted Development | Claude Code, GitHub Copilot |
-| Currently Learning | Spring Boot, Microservices |
+- **Backend & Integration:** Java, REST, SOAP, Oracle SOA Suite, OSB, WebLogic
+- **Databases:** SQL, PL/SQL, Oracle, PostgreSQL, Supabase
+- **Web Development:** JavaScript, React, Next.js, Node.js, PrestaShop
+- **Cloud & DevOps:** Azure, Vercel, Cloudflare, Git, SVN, Maven, Jenkins, Nexus, SonarQube
+- **AI & Research:** Python, PyTorch, nnU-Net v2, U-Mamba, CUDA
+- **AI-Assisted Development:** Claude Code, GitHub Copilot
+
+**Currently learning:** Spring Boot and microservices.
+
+---
 
 ## Featured Projects
 
-### Brain Lesion Segmentation
+### 🧠 [Brain Lesion Segmentation](https://github.com/Ivanlago28/brain-lesion-segmentation)
 
-Deep learning research developed as part of my Bachelor's Thesis at the University of Málaga, focusing on automated segmentation of multiple sclerosis lesions and brain metastases in MRI scans.
+Deep learning-based segmentation of brain lesions in MRI scans. Bachelor's Thesis at the University of Málaga.
 
-The project compares nnU-Net v2 and U-Mamba across MRI registration templates and different segmentation approaches. The repository includes the experimental workflow, thesis, presentation and demonstration.
+`Python` `PyTorch` `nnU-Net v2` `U-Mamba`
 
-**Tech stack:** Python · PyTorch · nnU-Net v2 · U-Mamba · CUDA · ANTsPy · SimpleITK
+### 🛒 [Resilian Clothes](https://resilianclothes.com/es/)
 
-[GitHub Repository](https://github.com/Ivanlago28/brain-lesion-segmentation)
+E-commerce website for a clothing brand, including full store setup and customisation.
 
-### Resilian Clothes
+`PrestaShop`
 
-E-commerce website for a clothing brand, involving full store setup and customisation using PrestaShop.
+### 🏋️ TrainingLife
 
-**Tech stack:** PrestaShop
+Web application for sports coaches to create, organise and share exercises and training sessions. *Currently in development.*
 
-[Live Website](https://resilianclothes.com/es/)
+`React` `Next.js` `Node.js` `Supabase` `Vercel` `Cloudflare` `Claude Code`
 
-### TrainingLife — In Development
-
-A web application designed for sports coaches to create, organise and share exercises and training sessions, built using an AI-assisted development workflow with Claude Code.
-
-The application uses Cloudflare Turnstile for bot protection during authentication and Cloudflare R2 for private image and video storage, with expiring signed URLs.
-
-The product roadmap includes training planning, exercise sharing, role management, subscriptions and multilingual support.
-
-**Tech stack:** React · Next.js · Node.js · Supabase · PostgreSQL · Vercel · Cloudflare R2 · Turnstile
+---
 
 ## Scientific Publication
 
-**Deep Learning-Based Brain Lesion Segmentation Across MRI Registration Templates**
+📄 **[Deep Learning-Based Brain Lesion Segmentation Across MRI Registration Templates](https://doi.org/10.1007/978-3-032-43170-7_2)**
 
-Springer — Lecture Notes in Computer Science (LNCS), CAEPIA 2026.
-
-[Read the paper](https://doi.org/10.1007/978-3-032-43170-7_2)
+Springer · Lecture Notes in Computer Science (LNCS) · CAEPIA 2026
